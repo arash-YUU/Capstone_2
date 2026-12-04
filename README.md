@@ -48,7 +48,7 @@ I’d track weekly revenue and sales counts for the promoted categories and comp
 
 ## Notebook and video
 
-- Jupyter notebook:
+- Jupyter notebook: _akrami_sales_analysis.ipynb_
 - 10-minute video walkthrough:
 
 To run the analysis, keep `StoreSales.csv`, `StoreDetail.csv`, `Products.csv`, `ProductCategories.csv`, and `customer_list.csv` in the same folder as the notebook. Open the notebook in Jupyter and run all cells from top to bottom. The project uses Python, pandas, and Matplotlib.
